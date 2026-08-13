@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "newAnalysis": "New analysis",
+    "history": "History",
+    "logout": "Log out"
+  },
+  "upload": {
+    "title": "Analyze your resume",
+    "dropzone": "Drag your resume (PDF) here, or",
+    "chooseFile": "Choose a file",
+    "changeFile": "Change file",
+    "language": "Analysis language",
+    "analyzing": "Analyzing...",
+    "submit": "Analyze my resume",
+    "errorNoFile": "Select a PDF file first.",
+    "errorNotPdf": "The file must be a PDF."
+  },
+  "history": {
+    "title": "Your analysis history",
+    "empty": "No analysis yet.",
+    "firstAnalysis": "Analyze your first resume"
+  },
+  "report": {
+    "analyzedOn": "Analyzed on",
+    "overallScore": "Overall score",
+    "summary": "Summary",
+    "sectionDetail": "Section breakdown",
+    "strengths": "Strengths",
+    "weaknesses": "Areas to improve",
+    "suggestedProjects": "Suggested projects",
+    "suggestedSkills": "Skills to develop",
+    "startChat": "Discuss with Verso",
+    "openingChat": "Opening..."
+  },
+  "chat": {
+    "title": "Verso",
+    "placeholder": "Type your question...",
+    "send": "Send",
+    "thinking": "Verso is writing a response...",
+    "emptyState": "Verso has read your resume. Ask why your score is low, how to rewrite an experience, or what projects to add."
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "signupTitle": "Create an account",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Log in",
+    "loggingIn": "Logging in...",
+    "signupButton": "Sign up",
+    "signingUp": "Creating...",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signupLink": "Sign up",
+    "loginLink": "Log in",
+    "checkEmail": "Check your email",
+    "checkEmailDesc": "A confirmation link was sent to"
+  },
+  "errors": {
+    "UNAUTHENTICATED": "You must be logged in to analyze a resume.",
+    "NO_FILE": "No file received.",
+    "NOT_PDF": "The file must be a PDF.",
+    "FILE_TOO_LARGE": "The file exceeds the maximum allowed size (10 MB).",
+    "CORRUPTED_PDF": "The PDF file appears to be corrupted or unreadable.",
+    "NO_TEXT_FOUND": "Couldn't extract text from this PDF. It may be scanned (image-based) or empty.",
+    "AI_QUOTA_EXCEEDED": "The AI service is temporarily overloaded. Please try again shortly.",
+    "AI_ERROR": "AI analysis failed. Please try again.",
+    "DB_ERROR": "Error while saving. Please try again.",
+    "UNKNOWN": "An unexpected error occurred."
+  }
+}

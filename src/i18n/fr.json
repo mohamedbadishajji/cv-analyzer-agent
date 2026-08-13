@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "newAnalysis": "Nouvelle analyse",
+    "history": "Historique",
+    "logout": "Déconnexion"
+  },
+  "upload": {
+    "title": "Analyse ton CV",
+    "dropzone": "Glisse ton CV (PDF) ici, ou",
+    "chooseFile": "Choisir un fichier",
+    "changeFile": "Changer de fichier",
+    "language": "Langue de l'analyse",
+    "analyzing": "Analyse en cours...",
+    "submit": "Analyser mon CV",
+    "errorNoFile": "Sélectionne un fichier PDF d'abord.",
+    "errorNotPdf": "Le fichier doit être un PDF."
+  },
+  "history": {
+    "title": "Historique de tes analyses",
+    "empty": "Aucune analyse pour l'instant.",
+    "firstAnalysis": "Analyse ton premier CV"
+  },
+  "report": {
+    "analyzedOn": "Analysé le",
+    "overallScore": "Score global",
+    "summary": "Résumé",
+    "sectionDetail": "Détail par section",
+    "strengths": "Points forts",
+    "weaknesses": "Points à améliorer",
+    "suggestedProjects": "Projets suggérés",
+    "suggestedSkills": "Compétences à renforcer",
+    "startChat": "Discuter avec Verso",
+    "openingChat": "Ouverture..."
+  },
+  "chat": {
+    "title": "Verso",
+    "placeholder": "Écris ta question...",
+    "send": "Envoyer",
+    "thinking": "Verso rédige une réponse...",
+    "emptyState": "Verso a lu ton CV. Demande-lui pourquoi ton score est bas, comment réécrire une expérience, ou quels projets ajouter."
+  },
+  "auth": {
+    "loginTitle": "Connexion",
+    "signupTitle": "Créer un compte",
+    "email": "Email",
+    "password": "Mot de passe",
+    "loginButton": "Se connecter",
+    "loggingIn": "Connexion...",
+    "signupButton": "S'inscrire",
+    "signingUp": "Création...",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "signupLink": "Inscris-toi",
+    "loginLink": "Connecte-toi",
+    "checkEmail": "Vérifie ton email",
+    "checkEmailDesc": "Un lien de confirmation a été envoyé à"
+  },
+  "errors": {
+    "UNAUTHENTICATED": "Tu dois être connecté pour analyser un CV.",
+    "NO_FILE": "Aucun fichier reçu.",
+    "NOT_PDF": "Le fichier doit être un PDF.",
+    "FILE_TOO_LARGE": "Le fichier dépasse la taille maximale autorisée (10 Mo).",
+    "CORRUPTED_PDF": "Le fichier PDF semble corrompu ou illisible.",
+    "NO_TEXT_FOUND": "Impossible d'extraire du texte de ce PDF. Il est peut-être scanné (image) ou vide.",
+    "AI_QUOTA_EXCEEDED": "Le service IA est temporairement surchargé. Réessaie dans quelques instants.",
+    "AI_ERROR": "L'analyse IA a échoué. Réessaie.",
+    "DB_ERROR": "Erreur lors de la sauvegarde. Réessaie.",
+    "UNKNOWN": "Une erreur inattendue est survenue."
+  }
+
+}
