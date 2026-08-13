@@ -27,38 +27,41 @@ Verso est un agent IA qui analyse un CV au format PDF, l'évalue sur plusieurs c
 | Déploiement | Vercel |
 
 ## Architecture
+
+```
 src/
 ├── app/
-│ ├── (auth)/ # Pages de connexion / inscription
-│ │ ├── login/
-│ │ └── signup/
-│ ├── (dashboard)/ # Pages protégées (nécessitent une session)
-│ │ ├── upload/ # Upload et lancement de l'analyse
-│ │ ├── report/[id]/ # Rapport détaillé d'un CV analysé
-│ │ ├── chat/[sessionId]/ # Conversation avec Verso
-│ │ ├── history/ # Historique des analyses
-│ │ └── layout.tsx # Layout partagé (navbar)
-│ ├── api/
-│ │ ├── analyze/ # Extraction + analyse Gemini + sauvegarde
-│ │ └── chat/
-│ │ ├── route.ts # Endpoint de streaming du chat
-│ │ └── session/ # Création d'une session de chat
-│ ├── layout.tsx # Layout racine (fonts, i18n, fond animé)
-│ └── proxy.ts # Middleware Supabase (rafraîchissement de session)
+│   ├── (auth)/              # Pages de connexion / inscription
+│   │   ├── login/
+│   │   └── signup/
+│   ├── (dashboard)/          # Pages protégées (nécessitent une session)
+│   │   ├── upload/           # Upload et lancement de l'analyse
+│   │   ├── report/[id]/      # Rapport détaillé d'un CV analysé
+│   │   ├── chat/[sessionId]/ # Conversation avec Verso
+│   │   ├── history/          # Historique des analyses
+│   │   └── layout.tsx        # Layout partagé (navbar)
+│   ├── api/
+│   │   ├── analyze/          # Extraction + analyse Gemini + sauvegarde
+│   │   └── chat/
+│   │       ├── route.ts      # Endpoint de streaming du chat
+│   │       └── session/      # Création d'une session de chat
+│   ├── layout.tsx            # Layout racine (fonts, i18n, fond animé)
+│   └── proxy.ts              # Middleware Supabase (rafraîchissement de session)
 ├── components/
-│ ├── ui/ # Composants réutilisables (Button...)
-│ ├── layout/ # NavBar, fond animé, transitions de page
-│ ├── upload/ # Zone de dépôt de CV
-│ ├── report/ # Affichage du rapport d'analyse
-│ ├── chat/ # Interface de conversation
-│ └── history/ # Liste des analyses passées
+│   ├── ui/                   # Composants réutilisables (Button...)
+│   ├── layout/                # NavBar, fond animé, transitions de page
+│   ├── upload/                # Zone de dépôt de CV
+│   ├── report/                # Affichage du rapport d'analyse
+│   ├── chat/                  # Interface de conversation
+│   └── history/                # Liste des analyses passées
 ├── lib/
-│ ├── supabase/ # Clients Supabase (browser + server)
-│ ├── langchain/ # Chaîne d'analyse (prompt → Gemini → JSON)
-│ ├── prompts/ # Construction des prompts
-│ └── pdf/ # Extraction de texte PDF
-├── types/ # Types partagés (CvAnalysis...)
-└── i18n/ # Dictionnaires FR/EN + contexte de langue
+│   ├── supabase/               # Clients Supabase (browser + server)
+│   ├── langchain/               # Chaîne d'analyse (prompt → Gemini → JSON)
+│   ├── prompts/                  # Construction des prompts
+│   └── pdf/                       # Extraction de texte PDF
+├── types/                          # Types partagés (CvAnalysis...)
+└── i18n/                            # Dictionnaires FR/EN + contexte de langue
+```
 
 ## Modèle de données (Supabase)
 
